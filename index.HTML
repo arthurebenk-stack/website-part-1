@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topnav">
+    <a class="active" href="index.HTML">Home</a>
+    <a href="about.HTML">About Us</a>
+    <a href="gallery.HTML">Gallery</a>
+    <a href="contact.HTML">Contact</a>
+    <a href="more.HTML">More Safaris</a>
+    </div>
+    <section>
+        <img class="mySlides" src="lion.jpg" style="height: 350px;">
+        <img class="mySlides" src="rhino.jpg" style="height: 350px;">
+        <img class="mySlides" src="elephant.jpg" style="height: 350px;">
+        <img class="mySlides" src="zebra.jpg" style="height: 350px;">
+        <img class="mySlides" src="bbbb.jpg" style="height: 350px;">
+        <img class="mySlides" src="cheetah.jpg" style="height: 350px;">
+        <img class="mySlides" src="giraffe.jpg" style="height:350px;">
+        <img class="mySlides" src="as1.jpg" style="height: 350px;">
+        <img class="mySlides" src="as2.jpg" style="height: 350px;">
+    </section>
+    <div class="footer">
+     <footer>
+        @copy rites reserved by Ebenezer
+         phone:020 884 0101
+     </footer>
+    </div>
+    <section>
+        <h1>What is a safari?</h1>
+
+        <p>An African safari is more than a holiday; it is one of the most complete travel experiences imaginable, blending heart-pounding wildlife encountered with deep moments of stillness. It is a journey that connects you to the raw power of nature, where the "Big Seven"—lion, rhino, elephant, zebra, buffalo, cheetah and giraffe—play out their roles in a delicate ecological balance.
+        <img src="as2.jpg" style="height: 100px">
+        <p>Modern safaris are increasingly focused on conservation tourism. By visiting these parks, travelers directly fund anti-poaching units, habitat restoration, and local community projects. Your presence ensures that these landscapes remain protected, proving that wildlife is worth more alive than dead.</p>
+    <p>Some safaris in Africa to visit; - Serengeti National Park (Tanzania), Okavango Delta (Botswana), Kruger National Park (South Africa), Masai Mara National Reserve (Kenya) and Ngorongoro Crater (Tanzania).</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/vktkK7U_Ixg?si=IdhW0VRNwZRis9_H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <script>
+
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x =document.getElementsByClassName("mySlides");
+
+            for (i = 0; i < x.length; i++){
+                x[i].style.display ="none"; 
+            }
+            myIndex++;
+            if(myIndex > x.length) {myIndex = 1}
+            x[myIndex-1].style.display = "block";
+            setTimeout(carousel, 3000);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+body{
+    margin: 0;
+    background-color: bisque;
+}
+.topnav {
+    overflow: hidden;
+    background-color: rgb(219, 116, 159);
+}
+.topnav a {
+float: left;
+color: rgb(10, 10, 230);
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+font-size: 18px;
+font-family: 'Times New Roman', Times, serif;
+}
+.topnav a :hover {
+    background-color: brown;
+    color: rgb(15, 214, 214);
+}
+.about {
+    background-color: rgb(99, 206, 206);
+    color: rgb(130, 42, 10);
+}
+.gallery {
+    background-color: aquamarine;
+    color: rgb(148, 82, 82);
+}
+.more {
+    background-color: rgb(247, 247, 179);
+    color: rgb(110, 110, 212);
+}
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(232, 67, 67);
+    text-align: center;
+    padding: 10px
+}
